@@ -9,6 +9,8 @@ Ma'am, Assignment 02 is here Saad Azhar 7993:https://github.com/saadiiiiseh1212-
 
 
 **Assignment 03**
+[Assignment.3 (1).docx](https://github.com/user-attachments/files/36953242/Assignment.3.1.docx)
+
 
 
 **Assignment 04**
